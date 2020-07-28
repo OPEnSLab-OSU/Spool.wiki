@@ -19,11 +19,12 @@ To do anything, you need to have an account. If you work at OPEnS and are using 
 
 ### Create a network
 
-Make sure that you are logged in.
-Click on Dashboard in the top left corner.
-Click "Register New Network."
-Add a network name and click "Register."
-Now Spool gives you the security credentials that allow the device to safely upload data to the server. You'll want to download this and save it for later. Click "Download."
+1. Make sure that you are logged in.
+2. Click on Dashboard in the top left corner.
+3. Click "Register New Network."
+4. Add a network name and click "Register."
+5. Now Spool gives you the security credentials that allow the device to safely upload data to the server. You'll want to download this and save it for later. Click "Download."
+
 
 You've now created a new network! If you go back to the dashboard, you should see your new network there.
 
