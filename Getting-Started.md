@@ -1,7 +1,11 @@
 # Running Spool for Development
 
-1. Clone the Github repository using: https://github.com/OPEnSLab-OSU/Spool.git.
+1. Clone the Github repository.
+
+   ```git clone https://github.com/OPEnSLab-OSU/Spool.git```
 2. Run npm install to install all dependencies.
+
+    ```npm install```
 3. Download and install the latest stable version of docker: https://docs.docker.com/get-docker/. 
 4. If you are on OS X you will need to increase the memory to 4.00 GB. This is found in Docker -> Preferences -> Resources -> Memory.
 5. Check that Docker is running. On OS X there is a docker icon in the toolbar at the top of the screen and on Windows there is a icon in the toolbar at the bottom of the screen.
