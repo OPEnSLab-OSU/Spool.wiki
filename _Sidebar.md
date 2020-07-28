@@ -1,4 +1,5 @@
 # Table of Contents
 
-* [Getting Started](/Getting-Started)
-* [Using Spool](/Using-Spool)
+* [Home](https://github.com/OPEnSLab-OSU/Spool/wiki/Home)
+* [Getting Started](https://github.com/OPEnSLab-OSU/Spool/wiki/Getting-Started)
+* [Using Spool](https://github.com/OPEnSLab-OSU/Spool/wiki/Using-Spool)
