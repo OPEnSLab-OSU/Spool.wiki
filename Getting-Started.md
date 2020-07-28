@@ -7,5 +7,25 @@
 5. If you work at OPEnS Lab: ask Maddie Smith for the secrets.zip folder which has the keys for Auth0. Put this folder in the parent folder of the Spool repository. If you need to test authentication stuff, contact also ask to be added as an Admin on the Auth0 service. 
    If you don't work at OPEnS Lab see the instructions for setting up Auth0.
 6. Start the application.
-    To run the application in development mode run `docker-compose up` in the top directory for the Spool repository. 
-7. To log into Spool (Username: testuser and Password: s@ta2jHXDXR7hN8)
+    To run the application in development mode run `docker-compose up` in the top directory for the Spool repository. This may take a few minutes to finish. The UI should be available at localhost:3001
+
+# Setting up Auth0
+
+# Using Spool
+
+Spool currently allows you to add networks and devices, log data from them, and create simple graph visualizations of the data.
+
+To do anything, you need to have an account. If you work at OPEnS and are using the OPEnS Auth0 there is a test user (username: testuser, password: ask Maddie Smith). Otherwise, you'll need to create a user in your Auth0.
+
+### Create a network
+
+Make sure that you are logged in.
+Click on Dashboard in the top left corner.
+Click "Register New Network."
+Add a network name and click "Register."
+Now Spool gives you the security credentials that allow the device to safely upload data to the server. You'll want to download this and save it for later. Click "Download."
+
+You've now created a new network! If you go back to the dashboard, you should see your new network there.
+
+# Testing the Device Endpoint
+
