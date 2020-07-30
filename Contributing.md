@@ -1,5 +1,7 @@
 # Creating and working on Issues
 
+# Pull requests
+
 # Git workflow
 
 Spool uses the [feature branching git workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow#:~:text=up%20Search%20Search-,Git%20Feature%20Branch%20Workflow,without%20disturbing%20the%20main%20codebase.)
@@ -13,4 +15,3 @@ To work on a new piece of code:
 4. Create a pull request to merge your feature branch into the development branch.
 
 # Project organization
-
