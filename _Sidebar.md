@@ -1,5 +1,16 @@
 # Table of Contents
 
 * [Home](https://github.com/OPEnSLab-OSU/Spool/wiki/Home)
-* [Getting Started](https://github.com/OPEnSLab-OSU/Spool/wiki/Developers:-Getting-Started)
 * [Using Spool](https://github.com/OPEnSLab-OSU/Spool/wiki/Using-Spool)
+     - Getting an Account
+     - Connecting a Loom Device
+     - Viewing and Visualizing Data
+* Developers
+     - [Getting Started](https://github.com/OPEnSLab-OSU/Spool/wiki/Developers:-Getting-Started)
+     - Spool Basics
+     - Documentation
+     - API
+     - [Contribution Guidelines](https://github.com/OPEnSLab-OSU/Spool/wiki/Contributing)
+     - Production Upkeep
+     - Setting up a Production Instance
+     - Troubleshooting
