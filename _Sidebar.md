@@ -11,6 +11,6 @@
      - Documentation
      - API
      - [Contribution Guidelines](https://github.com/OPEnSLab-OSU/Spool/wiki/Contributing)
-     - Production Upkeep
+     - [Production Upkeep](https://github.com/OPEnSLab-OSU/Spool/wiki/Production-Upkeep
      - Setting up a Production Instance
      - Troubleshooting
