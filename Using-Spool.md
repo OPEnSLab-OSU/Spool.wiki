@@ -21,6 +21,7 @@ Spool organizes your IoT system into "devices" and "networks." A "device" is any
 You've now created a new network! If you go back to the dashboard, you should see your new network there.
 
 ## Add Spool logging to a Loom device
+If you are having challenges with integrating your device with Loom, please contact Bryson Goto (gotob@oregonstate.edu) for hardware support.
 
 ## Add a device
 
