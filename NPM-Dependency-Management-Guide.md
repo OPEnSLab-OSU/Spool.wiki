@@ -31,7 +31,7 @@ Helpful npm packages to use: (install these using 'npm install -g <package-name>
 
 
 # NPM Troubleshooting
-If you see error messages like this, it may be caused by your node_modules/ directory.
+If you see error messages like this, it may be caused by a discrepancy between your node_modules/ directory and package.json.
 
 ![](images/NPM/node-modules-discrepancy.png)
 
