@@ -35,6 +35,10 @@ Spool may take a while to start the first time since it needs to download all th
 
 Note: If you are on OS X you may need to increase the memory to 4.00 GB. This is found in Docker -> Preferences -> Resources -> Memory.
 
+## Log in
+
+In order to log, view, or analyze any data, you must log in. Then, follow our guide to set up your network and device(s).
+
 ## Next Steps
 
 Spool Basics [Add Link to spool anatomy]
