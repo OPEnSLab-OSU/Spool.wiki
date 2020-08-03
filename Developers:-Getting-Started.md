@@ -1,3 +1,7 @@
+## Contributing to Spool Development?
+
+Welcome! Please familiarize yourself with the Spool code, the documentation, and our [Contributing](https://github.com/OPEnSLab-OSU/Spool/wiki/Developers:-Contributing) guide. Also, contact Maddie Smith with any questions: smitmad9@oregonstate.edu.
+
 
 ## Install Spool
 
@@ -22,6 +26,7 @@ curl -fsSL https://raw.githubusercontent.com/OPEnSLab-OSU/Spool/master/setup/Ins
 If you work at OPEnS Lab: ask Maddie Smith for the development authentication keys to Auth0. Put these keys into `Spool_Application/secrets/`
 If you don't work at OPEnS Lab see the instructions for setting up Auth0.
 
+
 ## Run Spool
 
 To run Spool call
@@ -35,9 +40,11 @@ Spool may take a while to start the first time since it needs to download all th
 
 Note: If you are on OS X you may need to increase the memory to 4.00 GB. This is found in Docker -> Preferences -> Resources -> Memory.
 
+
 ## Log in
 
 In order to log, view, or analyze any data, you must log in. Then, follow our guide to set up your network and device(s).
+
 
 ## Next Steps
 
