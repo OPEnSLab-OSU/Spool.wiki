@@ -1,6 +1,6 @@
 ## Contributing to Spool Development?
 
-Welcome! Please familiarize yourself with the Spool code, the documentation, and our [Contributing](https://github.com/OPEnSLab-OSU/Spool/wiki/Developers:-Contributing) guide. Also, contact Maddie Smith with any questions: smitmad9@oregonstate.edu.
+Welcome! Please familiarize yourself with the Spool code, the documentation, and our [Contributing](https://github.com/OPEnSLab-OSU/Spool/wiki/Contributing) guide. Also, contact Maddie Smith with any questions: smitmad9@oregonstate.edu.
 
 
 ## Install Spool
