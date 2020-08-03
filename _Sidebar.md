@@ -13,4 +13,4 @@
      - [Contribution Guidelines](https://github.com/OPEnSLab-OSU/Spool/wiki/Contributing)
      - [Production Upkeep](https://github.com/OPEnSLab-OSU/Spool/wiki/Developers:-Production-Upkeep)
      - Setting up a Production Instance
-     - Troubleshooting
+     - [Troubleshooting](https://github.com/OPEnSLab-OSU/Spool/wiki/Developers:-Troubleshooting)
