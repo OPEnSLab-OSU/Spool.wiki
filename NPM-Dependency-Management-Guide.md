@@ -1,6 +1,6 @@
 # NPM Vulnerabilities
 Occasionally there are security vulnerabilities in the npm packages that you install. You can find them by running `npm audit` from the command line:
-![](images/npm-audit.png)
+![](images/Getting-Started/New-Coordinator-Info.png)
 
 
 Npm audit is also run in the background with `npm install`, so you will see something like this when you first install the modules (though hopefully not as many vulnerabilities) and/or when you run `npm audit`.
