@@ -28,3 +28,15 @@ Helpful npm packages to use: (install these using 'npm install -g <package-name>
 * Running `npm-check` determines and displays dependencies which are outdated (similar to npm-check-updates), incorrect, and/or unused. It also provides a helpful link to the documentation for each listed module.
 * This can be useful when inheriting the project or making major changes to any components to see if it is possible to eliminate unused dependencies and make the project as small and efficient as possible.
 * For more information about this package, check out the documentation: https://www.npmjs.com/package/npm-check
+
+
+# NPM Troubleshooting
+If you see error messages like this, it may be caused by your node_modules/ directory.
+
+![](images/NPM/node-modules-discrepancy.png)
+
+To solve this, follow these steps:
+1. `npm clean cache --force`
+2. `rm -r node_modules/`
+3. `rm package-lock.json`
+4. `npm install`
