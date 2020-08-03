@@ -16,6 +16,6 @@ Note: Once a fix is released for react-scripts, we will update to the newer vers
 
 ## MongoDB Connection
 If you see this error:
-![](/images/Getting-Started/mongo-network-error.png)
+![](images/Getting-Started/mongo-network-error.png)
 
 Double check that your current IP address is listed under the Network Access tab in the MongoDB Atlas cluster.
