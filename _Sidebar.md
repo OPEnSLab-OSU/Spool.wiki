@@ -1,7 +1,7 @@
 # Table of Contents
 
 * [Home](https://github.com/OPEnSLab-OSU/Spool/wiki/Home)
-* [Using Spool](https://github.com/OPEnSLab-OSU/Spool/wiki/Using-Spool)
+* [Users](https://github.com/OPEnSLab-OSU/Spool/wiki/Using-Spool)
      - Getting an Account
      - Connecting a Loom Device
      - Viewing and Visualizing Data
