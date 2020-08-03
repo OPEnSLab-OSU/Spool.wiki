@@ -1,5 +1,6 @@
 # NPM Vulnerabilities
 Occasionally there are security vulnerabilities in the npm packages that you install. You can find them by running `npm audit` from the command line:
+
 ![](images/NPM/npm-audit.png)
 
 
@@ -8,6 +9,7 @@ Npm audit is also run in the background with `npm install`, so you will see some
 
 You can fix many vulnerabilities by running `npm audit fix` from the command line. This command by default only fixes semver-compatible changes, so it might not fix everything but it is also unlikely to create changes that will break your project. To learn more you can check out: https://docs.npmjs.com/auditing-package-dependencies-for-security-vulnerabilities. 
 After running `npm audit fix`, you will see a summary report like this:
+
 ![](images/NPM/npm-audit-fix.png)
 
 # NPM Updates
