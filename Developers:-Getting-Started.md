@@ -43,7 +43,7 @@ Note: If you are on OS X you may need to increase the memory to 4.00 GB. This is
 
 ## Log in
 
-In order to log, view, or analyze any data, you must log in. Then, follow our guide to set up your network and device(s).
+In order to log, view, or analyze any data, you must log in. Then, follow our [guide](https://github.com/OPEnSLab-OSU/Spool/wiki/Using-Spool) to set up your network and device(s).
 
 
 ## Next Steps
