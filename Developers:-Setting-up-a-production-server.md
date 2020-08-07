@@ -2,8 +2,7 @@ This page provides a rough outline of how to set up a production instance of Spo
 
 ## Resources 
 
-To set up a production instance of Spool 2 servers with unique public IP addresses **or**
-1 server with a public-facing IP address and an nginx proxy for two different domains/subdomains.
+To set up a production instance of Spool 2 servers with unique public IP addresses. If you only have one server with a public-facing IP address you could try using an nginx proxy on it for two different domains/subdomains. This page does not describe how to do that or configure certificates to work with that.
 You'll also want a Cloudflare (or other web application firewall) account and a domain/subdomain name with domain name service pointed at each of your servers (this can be done in Cloudflare).
 
 This page assumes that you are running Ubuntu 18.04 LTS on the server.
@@ -54,13 +53,10 @@ This command may not work for you unless you are running it as the root user. If
 
 ## Certificates
 
-Before setting up certificates, the dns and iptables need to be configured first.
-Certificate Authority
+Before setting up certificates, the dns and iptables need to be configured first. Spool needs certificates for both servers and a certificate authority.
 
-If the certificate authority expires, you don’t need to reconfigure all the devices. Instead, generate a new certificate using the same private key and subject. Then the existing client certificates will all verify correctly.
+[Creating a Certificate Authority](https://github.com/OPEnSLab-OSU/Spool/wiki/Developers:-Managing-Certificates#creating-a-certificate-authority)
 
-Auth0
+You'll need to [generate production certificates](https://github.com/OPEnSLab-OSU/Spool/wiki/Developers:-Managing-Certificates#generating-production-certificates) for both servers.
 
-You need to make sure that Auth0 is configured correctly for both the frontend and the api.
-
-The auth0 configuration for the frontend is stored in src/config.json, the configuration variables for the backend are stored in the env file.
+If the certificate authority expires, you don’t need to reconfigure all the devices. Instead, generate a new certificate using the same private key and subject. Then the existing client certificates will all verify correctly. See [renewing a certificate authority](https://github.com/OPEnSLab-OSU/Spool/wiki/Developers:-Managing-Certificates#renewing-or-replacing-an-expired-certificate-authority).
