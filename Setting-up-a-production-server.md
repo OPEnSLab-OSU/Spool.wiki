@@ -33,7 +33,7 @@ Copy the output of this command and save it somewhere. Now try to connect to the
 iptables -L -v -n –line-numbers
 ```
 
-again and use a [diff checker](e.g. https://www.diffchecker.com/diff) to see what iptable rules were hit when you requested the page. If you are hitting a rule that says drop then your connection is getting dropped and either your iptables or your proxy is setup incorrectly.
+again and use a [diff checker](https://www.diffchecker.com/diff) to see what iptable rules were hit when you requested the page. If you are hitting a rule that says drop then your connection is getting dropped and either your iptables or your proxy is setup incorrectly.
 
 ### Persisting iptables
 
