@@ -1,4 +1,4 @@
-This page provides a rough outline of how to set up a production instance of Spool. There are many ways to do this, and different users might have different needs that OPEnS lab (more security, less security, heavier traffic capabilities, etc.) that suggest different configurations.
+This page provides a rough outline of how to set up a production instance of Spool. There are many ways to do this, and different users might have different needs that OPEnS lab (more security, less security, heavier traffic capabilities, etc.) that suggest different configurations. If your needs are different the OPEnS lab, this guide may not be very useful to you.
 
 ## Required Resources 
 
