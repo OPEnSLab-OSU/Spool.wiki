@@ -1,13 +1,22 @@
-# Introduction
+
 Spool is a data logging and device management platform for Loom.
 
-# Getting started with Spool
+## Getting started with Spool
 
-[Running Spool for Development](https://github.com/OPEnSLab-OSU/Spool/wiki/Getting-Started#running-spool-for-development)
+### Users
+
+Using Spool
+
+Getting an OPEnS Spool Account
+
+Connecting a Loom Device
+
+### Developers
+
+[Getting Started](https://github.com/OPEnSLab-OSU/Spool/wiki/Getting-Started#running-spool-for-development)
 
 [Documentation](https://openslab-osu.github.io/Spool)
 
-# Features
+Contributing
 
-# Contributing
 
