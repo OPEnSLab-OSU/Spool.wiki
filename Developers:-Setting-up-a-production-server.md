@@ -1,9 +1,11 @@
 This page provides a rough outline of how to set up a production instance of Spool. There are many ways to do this, and different users might have different needs that OPEnS lab (more security, less security, heavier traffic capabilities, etc.) that suggest different configurations.
 
-## Resources 
+## Required Resources 
 
-To set up a production instance of Spool you need two servers with unique public IP addresses. If you only have one server with a public-facing IP address you could try using an nginx proxy on it for two different domains/subdomains. This page does not describe how to do that or configure certificates to work with that.
-You'll also want a Cloudflare (or other web application firewall) account and a domain/subdomain name with domain name service pointed at each of your servers (this can be done in Cloudflare).
+To set up a production instance of Spool you need:
+- Two servers with unique public IP addresses
+- Cloudflare or another web application firewall
+- Two domain/subdomains with DNS pointed at each of the servers
 
 This page assumes that you are running Ubuntu 18.04 LTS on the server.
 
