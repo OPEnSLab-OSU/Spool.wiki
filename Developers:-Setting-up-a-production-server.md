@@ -2,7 +2,7 @@ This page provides a rough outline of how to set up a production instance of Spo
 
 ## Resources 
 
-To set up a production instance of Spool 2 servers with unique public IP addresses. If you only have one server with a public-facing IP address you could try using an nginx proxy on it for two different domains/subdomains. This page does not describe how to do that or configure certificates to work with that.
+To set up a production instance of Spool you need two servers with unique public IP addresses. If you only have one server with a public-facing IP address you could try using an nginx proxy on it for two different domains/subdomains. This page does not describe how to do that or configure certificates to work with that.
 You'll also want a Cloudflare (or other web application firewall) account and a domain/subdomain name with domain name service pointed at each of your servers (this can be done in Cloudflare).
 
 This page assumes that you are running Ubuntu 18.04 LTS on the server.
