@@ -1,13 +1,27 @@
 Except for the Spool server production certificates, all Spool certificates are generated using OpenSSL. OpenSSL comes preinstalled on Mac OS X and many Linux Distros. If you are using Windows, OpenSSL is included in Git for Windows (see [here](https://stackoverflow.com/questions/50625283/how-to-install-openssl-in-windows-10)) or you can find unofficial binaries on the [OpenSSL wiki](https://wiki.openssl.org/index.php/Binaries).
 
-# Generating server certificates
+# Server certificates
 
-## Development
+## Generating Development Certificates
 
 The spool install script will automatically generate the required development certificates for you. See Getting Started.
 If you lost your secrets folder, run ```source Spool/setup/Generate-Certificates.sh``` in the `Spool_Application` directory to generate new ones.
 
-# Adding certificate to Loom
+## Generating Production Certificates
+
+The OPEnS production instance of Spool uses Letsencrypt certificates. If you are working on the OPEnS production instance of Spool you shouldn't need to create new certificates unless you are moving the servers. If they aren't working, try renewing them and setting up autorenewal again (see below).
+
+Before generating Letsencrypt certificates you'll need to have your DNS and iptables set up so that the server can accept allowed traffic on port 443. To generate the certificates use [certbot](https://certbot.eff.org/instructions). The certbot website has straightforward instructions on how to install certbot and generate new certificates for your site. The Lab’s servers are running Ubuntu 18.04 LTS
+
+Once you create the ssl certificate, you’ll need to modify the permissions on the certificate file so that docker can access it and mount it into the container. Specifically, you'll want to run 
+`sudo chmod 755 /etc/letsencrypt/live/`. If the server still won't start, also do `sudo chmod 755 /etc/letsencrypt/archive/`.
+
+**Todo: figure out a better solution to this that doesn't involve weakening protection of the certificate. For example, running a docker swarm or a kubernetes cluster would probably allow us to feed in secrets in a way that doesn't involve reading files.**
+
+## Autorenewing production certificates
+Create a crontab task to run `certbot renew` weekly. To open/create crontab file run `crontab -e` then add `@weekly sudo certbot renew` to the list of crontab tasks.
+
+# Adding a certificate to Loom
 
 In order to use Spool with Loom, you must update Loom's SSL trust anchors to include the Spool Certificate Authority certificate. OPEnS Lab's production Spool certificate authority will be included by default in the loom SSL trust anchors.
 
