@@ -10,7 +10,7 @@ Spool uses a certificate authority to manage device authentication. See [here](h
 * [Renewing a certificate authority](https://github.com/OPEnSLab-OSU/Spool/wiki/Developers:-Managing-Certificates#renewing-or-replacing-an-expired-certificate-authority)
 
 ## NPM Dependency Management Guide
-Spool is reliant on dependencies from Node Package Manager (NPM), an open source repository for node.js projects and functionality. The modules are stored in the node_modules folder on your local machine and the list of dependencies are included in package.json. These modules are frequently updated and improved. As a developer, you will need to manage this. Here is the [NPM Dependency Management Guide](https://github.com/OPEnSLab-OSU/Spool/wiki/NPM-Dependency-Management-Guide).
+Spool relies on dependencies from Node Package Manager (NPM), an open-source repository for node.js projects and functionality. The modules are stored in the node_modules folder on your local machine and the list of dependencies is included in package.json. These modules are frequently updated and improved. As a developer, you will need to manage this. Here is the [NPM Dependency Management Guide](https://github.com/OPEnSLab-OSU/Spool/wiki/NPM-Dependency-Management-Guide).
 
 ## Managing Users
 We will add this section when we launch Spool for users.
