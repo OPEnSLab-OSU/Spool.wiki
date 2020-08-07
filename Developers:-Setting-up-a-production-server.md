@@ -54,24 +54,6 @@ This command may not work for you unless you are running it as the root user. If
 ## Certificates
 
 Before setting up certificates, the dns and iptables need to be configured first.
-You’ll want to use certbot to generate ssl certificates for the domain: https://certbot.eff.org/instructions
-The Lab’s servers are running Ubuntu 18.04 LTS
-
-Once you create the ssl certificate, you’ll need to modify the permissions on the certificate file so that docker-compose can access it.
-
- /etc/letsencrypt/live/device.open-sensing.org/fullchain.pem
-   Your key file has been saved at:
-   /etc/letsencrypt/live/device.open-sensing.org/privkey.pem
-
-create a crontab task to run certbot renew weekly.
-
-To open/create crontab file
-crontab -e
-
-add “@weekly sudo certbot renew”
-
-I’m not 100% sure this will actually succeed so if the cert expires in 3 months it doesn’t work.
-
 Certificate Authority
 
 If the certificate authority expires, you don’t need to reconfigure all the devices. Instead, generate a new certificate using the same private key and subject. Then the existing client certificates will all verify correctly.
