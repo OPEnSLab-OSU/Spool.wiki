@@ -1,33 +1,58 @@
-user server: 140.211.166.251
-device server: 140.211.166.43
-what I’ve learned/remembered about the setup in production
+This page provides a rough outline of how to set up a production instance of Spool. There are many ways to do this, and different users might have different needs that OPEnS lab (more security, less security, heavier traffic capabilities, etc.) that suggest different configurations.
 
-you want a spool user (unix user)
-you want to make sure that only the spool user can access authentication keys, run docker, etc. Noah set this up so I’m not exactly sure what he did.
-you want to run the application as the spool user.
+## Resources 
 
-Cloudflare:
-Need to add cloudflare ips to IPTable Accept. I don’t know what else Noah did to the IP Tables. You need to drop connections coming from everywhere else.
-See: https://support.cloudflare.com/hc/en-us/articles/201897700-Allowing-Cloudflare-IP-addresses
-and: https://stackoverflow.com/questions/62821274/docker-container-accessible-only-via-cloudflare-cdn-selected-ip-ranges
+2 servers with unique public IP addresses **or**
+1 server with a public facing IP address and a nginx proxy for two different domains/subdomains.
 
-If this is a new server you probably only need to do one or the other, but doing both won't hurt.
+This page assumes that you are running Ubuntu 18.04 LTS on the server.
 
-Troubleshooting tips:
+## Unix Users
+You want a spool user (unix user) and user group. You want to make sure that only the spool user can access authentication keys, run docker, etc. Noah set this up so I’m not exactly sure what he did. When you run the application you'll want to run it as the spool user.
+
+## Cloudflare
+If you are using Cloudflare as a WAF you'll need to configure the servers IP tables to accept the Cloudflare IPs but no others.
+See [this page](https://support.cloudflare.com/hc/en-us/articles/201897700-Allowing-Cloudflare-IP-addresses) from Cloudflare. You'll also need to make sure there is a rule in your ACCEPT iptable rules which drops all other connections. It is also possible to configure the docker iptable rules to only traffic coming from the Cloudflare domains. For more information on doing this see [here](https://stackoverflow.com/questions/62821274/docker-container-accessible-only-via-cloudflare-cdn-selected-ip-ranges). It's a good idea to run a test server to check if your iptables are set up correctly. You should be able to access it through the domain (since it is being proxied by Cloudflare) but not directly with the public-facing IP Address.
+
+### Troubleshooting Cloudflare iptables
 To ensure it isn’t just a problem with the server/docker, run a python web server on 443 with
-sudo python -m SimpleHTTPServer 443 Note: This is NOT secure/good practice so don’t leave it running when you stop troubleshooting
+``` bash
+sudo python -m SimpleHTTPServer 443
+```
+ Note: This is **NOT** secure/good practice so don’t leave it running when you stop troubleshooting.
 
-Try to access the server in the browser
-If there is no response and no connection message in the terminal, the connecting is probably getting dropped by iptables.
+Now try to access the server in the browser.
+If there is no response and no connection message in the terminal the connecting is probably getting dropped by your iptables.
 
 To confirm this, you can list the iptables and how many times each rule has been hit with 
+``` bash
 iptables -L -v -n --line-numbers
-save what this looks like somewhere
-try to connect to the page again
-run iptables -L -v -n –line-numbers
-again and use a diff checker (e.g. https://www.diffchecker.com/diff) to see what iptable rules were hit when you requested the page.
+```
+Copy the output of this command and save it somewhere. Now try to connect to the page again. Run
+``` bash
+iptables -L -v -n –line-numbers
+```
 
-Certificates:
+again and use a [diff checker](e.g. https://www.diffchecker.com/diff) to see what iptable rules were hit when you requested the page. If you are hitting a rule that says drop then your connection is getting dropped and either your iptables or your proxy is setup incorrectly.
+
+### Persisting iptables
+
+By default, iptables are reset whenever the machine restarts. We don't want this to happen because it will break our setup. To save the iptables, install iptables persistent.
+
+``` bash
+apt-get install iptables-persistent
+```
+
+Any current rules will be saved to `/etc/iptables/rules.v4` (for IPv4 rules).
+If you update the rules and want to save them, run
+``` bash
+iptables-save > /etc/iptables/rules.v4
+```
+
+This command may not work for you unless you are running it as the root user. If it fails because of a permission denied error, run `su sudu` and try again. Make sure to switch back to your user after doing this.
+
+## Certificates
+
 Before setting up certificates, the dns and iptables need to be configured first.
 You’ll want to use certbot to generate ssl certificates for the domain: https://certbot.eff.org/instructions
 The Lab’s servers are running Ubuntu 18.04 LTS
