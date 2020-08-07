@@ -1,5 +1,5 @@
 
-Spool is a data logging and device management platform for Loom.
+Spool is a data logging and device management platform for [Loom](https://github.com/OPEnSLab-OSU/Loom/wiki).
 
 ## Getting started with Spool
 
