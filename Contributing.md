@@ -6,7 +6,7 @@
 
 Spool uses the [feature branching git workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow#:~:text=up%20Search%20Search-,Git%20Feature%20Branch%20Workflow,without%20disturbing%20the%20main%20codebase).
 
-The basic idea is that all development for a specific task (feature, bug fix, etc.) is done its own branch. For example, say you wanted to add an API endpoint to spool that would allow devices to query for the current price of pineapple futures. In git, you would create a new branch from the current dev branch (either on Github or locally) called “feat/pineapple-futures-endpoint.” All the work to implement this new endpoint would happen in this branch. When the endpoint is implemented and tested you push it to the Github repository and create a pull request to merge it into the current dev branch.
+All development for a specific task (feature, bug fix, etc.) is done its own branch. For example, if you wanted to add an API endpoint to Spool that would allow devices to query for the current price of pineapple futures. In git, you would create a new branch from the current dev branch (either on Github or locally) called “feat/pineapple-futures-endpoint.” All the work to implement this new endpoint would happen in this branch. When the endpoint is implemented and tested you push it to the Github repository and create a pull request to merge it into the current dev branch.
 
 To work on a new piece of code:
 1. Create a branch from dev called “feat/my-feature-name” or “fix/my-bug-name.” This is your “feature branch”
