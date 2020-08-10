@@ -5,7 +5,7 @@ Spool is a data logging and device management platform for [Loom](https://github
 
 ### Users
 
-Using Spool
+[Using Spool](https://github.com/OPEnSLab-OSU/Spool/wiki/Using-Spool)
 
 Getting an OPEnS Spool Account
 
