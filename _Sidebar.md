@@ -11,7 +11,7 @@
      - Spool Basics
      - [Documentation](https://openslab-osu.github.io/Spool)
      - API
-     - [Contribution Guidelines](https://github.com/OPEnSLab-OSU/Spool/wiki/Contributing)
+     - [Contributing](https://github.com/OPEnSLab-OSU/Spool/wiki/Contributing)
      - [Production Upkeep](https://github.com/OPEnSLab-OSU/Spool/wiki/Developers:-Production-Upkeep)
      - [Setting up a Production Server](https://github.com/OPEnSLab-OSU/Spool/wiki/Developers:-Setting-up-a-production-server)
      - [Troubleshooting](https://github.com/OPEnSLab-OSU/Spool/wiki/Developers:-Troubleshooting)
