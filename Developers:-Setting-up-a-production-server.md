@@ -109,14 +109,13 @@ If this is the user-facing server, set up to accept traffic from the cloudflare 
 
 Add Cloudflare to the iptables:
 ``` bash
-iptables -F DOCKER-USER 
-iptables -I DOCKER-USER -j RETURN 
-iptables -I DOCKER-USER -p tcp -m multiport --dports http,https -j DROP
-for ip in `curl -s https://www.cloudflare.com/ips-v4`;\ do iptables -I INPUT -p tcp -m multiport --dports https -s $ip -j ACCEPT; iptables -I DOCKER-USER -p tcp -i eth0 -m multiport --dports https -s $ip -j RETURN;\ done
-iptables -I DOCKER-USER -o eth0 -d 0.0.0.0/0 -j ACCEPT
+sudo iptables -F DOCKER-USER 
+sudo iptables -I DOCKER-USER -j RETURN 
+sudo iptables -I DOCKER-USER -p tcp -m multiport --dports http,https -j DROP
+for ip in `curl -s https://www.cloudflare.com/ips-v4`;\ do sudo iptables -I INPUT -p tcp -m multiport --dports https -s $ip -j ACCEPT; sudo iptables -I DOCKER-USER -p tcp -i eth0 -m multiport --dports https -s $ip -j RETURN;\ done
+sudo iptables -I DOCKER-USER -o eth0 -d 0.0.0.0/0 -j ACCEPT
 Save the iptables: `sudo netfilter-persistent save`
 ```
-You may need to modify the iptables as root.
 
 Once this is set up, check that the server isn't available from its public-facing IP address but is available through the Cloudflare proxy.
 An easy way to do this is to run `sudo python -m SimpleHTTPServer 443` and attempt to reach the server through the IP and through the proxy. The server should print an error message only with the proxy.
@@ -145,6 +144,13 @@ again and use a [diff checker](https://www.diffchecker.com/diff) to see what ipt
 ### Device Facing Server
 
 If this is the device facing server, just add rules to accept TLS traffic.
+
+``` bash
+sudo iptables -I INPUT -p tcp --dport 443 -m conntrack --ctstate NEW,ESTABLISHED -j ACCEPT
+sudo iptables -I OUTPUT -p tcp --sport 443 -m conntrack --ctstate ESTABLISHED -j ACCEPT
+```
+
+Save the configuration `sudo netfilter-persistent save`.
 
 ## Docker
 
