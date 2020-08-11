@@ -5,9 +5,11 @@ This page provides a rough outline of how to set up a production instance of Spo
 To set up a production instance of Spool you need:
 - Two servers with unique public IP addresses
 - Cloudflare or another web application firewall
+- An Auth0 setup for Spool
+- A MongoDB cluster
 - Two domain/subdomains with DNS pointed at each of the servers
 
-This page assumes that you are running Ubuntu 18.04 LTS on the server and that you are SSH'd into the server that will run the user-facing API and user interface.
+This page assumes that you are running Ubuntu 18.04 LTS on the server. Unless otherwise stated, all commands are meant to be run on the servers.
 
 ## Unix Users
 You want a spool user (Unix user) and user group. 
