@@ -4,7 +4,7 @@
 * Users
      - [Using Spool](https://github.com/OPEnSLab-OSU/Spool/wiki/Using-Spool)
      - Getting an Account
-     - [Connecting a Loom Device](https://github.com/OPEnSLab-OSU/Spool/wiki/Using-Spool#connecting-a-loom-device)
+     - [Connecting a Loom Device](https://github.com/OPEnSLab-OSU/Spool/wiki/Using-Spool#add-spool-logging-to-a-loom-device)
      - Viewing and Visualizing Data
 * Developers
      - [Getting Started](https://github.com/OPEnSLab-OSU/Spool/wiki/Developers:-Getting-Started)
