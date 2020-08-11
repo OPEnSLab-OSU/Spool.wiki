@@ -10,7 +10,7 @@ To enable Spool logging, in your Loom device's `config.h` file add a component f
       'params':[\
         'Spool1',\
         7001,\
-        '<Device Id>',\
+        '<Coordinator_Id>',\
         '<Device Id>',\
         '<Data Run>',\
         '-----BEGIN CERTIFICATE-----<Your Device Certificate>-----END CERTIFICATE-----\n',\
@@ -28,7 +28,7 @@ If you don't already have an internet platform in your `config.h`, add one. For 
       'name':'Ethernet',\
       'params':[\
         'Ether1',\
-        [152,118,182,16,97,214],\
+        [<your-mac-address-in-decimal>],\
         [192,168,0,1]
       ]\
     },\
@@ -79,7 +79,7 @@ Your Loom device's config.h file should now look something like this:
         'Spool1',\
         7001,\
         '<Coordinator_Id>',\
-        '<Coordinator_Id>',\
+        '<Device Id>',\
         '<Data Run>',\
         '-----BEGIN CERTIFICATE-----<Your Device Certificate>-----END CERTIFICATE-----\n',\
         '-----BEGIN EC PRIVATE KEY-----<Your Device Key>-----END EC PRIVATE KEY-----\n',\
@@ -105,7 +105,13 @@ const char* json_config =
 ;
 
 // Set enabled modules
-LoomFactory<Loom_Analog, Loom_Bluetooth> ModuleFactory{};
+LoomFactory<
+	Enable::Internet::All,
+	Enable::Sensors::Enabled,
+	Enable::Radios::Disabled,
+	Enable::Actuators::Enabled,
+	Enable::Max::Disabled
+> ModuleFactory{};
 
 LoomManager Loom{ &ModuleFactory };
 
@@ -127,7 +133,7 @@ void loop()
 	Loom.package();
 	Loom.display_data();
 	Loom.pause();
-  Loom.Spool().publish();
+        Loom.Spool().publish();
 }
 ```
 
