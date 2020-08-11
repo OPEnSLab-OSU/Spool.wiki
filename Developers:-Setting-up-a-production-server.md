@@ -7,7 +7,7 @@ To set up a production instance of Spool you need:
 - Cloudflare or another web application firewall
 - An Auth0 setup for Spool
 - A MongoDB cluster
-- Two domain/subdomains with DNS pointed at each of the servers
+- Two domain/subdomains with Cloudflare DNS pointed at the servers public-facing IP Address
 
 This page assumes that you are running Ubuntu 18.04 LTS on the server. Unless otherwise stated, all commands are meant to be run on the servers.
 
