@@ -215,3 +215,20 @@ AUTH0_DOMAIN={your auth0 tenant domain}
 MONGO_USERNAME={Your mongodb username}
 MONGO_ADDRESS={uri address of your mongo db after the @}
 ```
+
+## Running Spool
+
+Now you should be ready to run Spool.
+
+To run the user-facing server `docker-compose -f docker-compose.prod.yml up`.
+To run the device-facing server `docker-compose -f docker-compose.device.prod.yml up`.
+
+## Continuous Deployment
+
+The docker hub image for eliwinkelman/spool:production is updated automatically when new releases are made to Spool. If you want your servers to automatically start running the most up to date version you can use Watchtower. Watchtower will pull new images from Docker hub and gracefully update running containers. To start Watchtower run
+``` bash
+docker run -d \
+    --name watchtower \
+    -v /var/run/docker.sock:/var/run/docker.sock \
+    containrrr/watchtower
+```
