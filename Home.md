@@ -9,7 +9,7 @@ Spool is a data logging and device management platform for [Loom](https://github
 
 Getting an OPEnS Spool Account
 
-Connecting a Loom Device
+[Connecting a Loom Device](https://github.com/OPEnSLab-OSU/Spool/wiki/Users:-Connecting-a-Loom-Device)
 
 ### Developers
 
