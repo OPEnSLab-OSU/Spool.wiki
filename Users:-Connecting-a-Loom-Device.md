@@ -1,6 +1,6 @@
-Once you've created a network and saved the credentials to your computer you're ready to configure your loom device. If you haven't created a network see [creating a network]().
+Once you've created a network and saved the credentials to your computer you're ready to configure your loom device. If you haven't created a network see [creating a network](https://github.com/OPEnSLab-OSU/Spool/wiki/Using-Spool).
 
-You'll need to have Loom installed, some basic experience configuring devices using Loom, and a Loom compatible device with a WiFi or Ethernet shield. [Link]
+You'll need to have [Loom](https://github.com/OPEnSLab-OSU/Loom/wiki/) installed, some basic experience configuring devices using Loom, and a Loom compatible device with a WiFi or Ethernet shield.
 
 To enable Spool logging, in your Loom device's `config.h` file add a component for Spool, replacing <Coordinator Id> with your device id, <Your Device Certificate> with your device certificate, and <Your Device Key> with your device key. All of these values are found in the network credentials you downloaded when creating a network.
 
