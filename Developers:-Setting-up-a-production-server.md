@@ -111,13 +111,9 @@ If this is the user-facing server, set up to accept traffic from the cloudflare 
 
 Add Cloudflare to the iptables:
 ``` bash
-sudo iptables -F DOCKER-USER 
-sudo iptables -I DOCKER-USER -j RETURN 
-sudo iptables -I DOCKER-USER -p tcp -m multiport --dports http,https -j DROP
-for ip in `curl -s https://www.cloudflare.com/ips-v4`;\ do sudo iptables -I INPUT -p tcp -m multiport --dports https -s $ip -j ACCEPT; sudo iptables -I DOCKER-USER -p tcp -i eth0 -m multiport --dports https -s $ip -j RETURN;\ done
-sudo iptables -I DOCKER-USER -o eth0 -d 0.0.0.0/0 -j ACCEPT
-Save the iptables: `sudo netfilter-persistent save`
+for ip in `curl -s https://www.cloudflare.com/ips-v4`;\ do sudo iptables -I INPUT -p tcp -m multiport --dports https -s $ip -j ACCEPT;\ done
 ```
+Save the iptables: `sudo netfilter-persistent save`
 
 Once this is set up, check that the server isn't available from its public-facing IP address but is available through the Cloudflare proxy.
 An easy way to do this is to run `sudo python -m SimpleHTTPServer 443` and attempt to reach the server through the IP and through the proxy. The server should print an error message only with the proxy.
@@ -227,12 +223,6 @@ Now you should be ready to run Spool.
 To run the user-facing server `docker-compose -f docker-compose.prod.yml up`.
 To run the device-facing server `docker-compose -f docker-compose.device.prod.yml up`.
 
-## Continuous Deployment
+## Updating Spool
 
-The docker hub image for eliwinkelman/spool:production is updated automatically when new releases are made to Spool. If you want your servers to automatically start running the most up to date version you can use Watchtower. Watchtower will pull new images from Docker hub and gracefully update running containers. To start Watchtower run
-``` bash
-docker run -d \
-    --name watchtower \
-    -v /var/run/docker.sock:/var/run/docker.sock \
-    containrrr/watchtower
-```
+To update Spool on the server, check for a new docker image `docker pull eliwinkelman/spool:production`. If there is a new imageupdate the container by running `docker-compose stop` and then starting the server again (see Running Spool above).
