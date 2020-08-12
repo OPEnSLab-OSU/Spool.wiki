@@ -28,8 +28,8 @@ Once you've created a network and saved the credentials to your computer you're 
 - You'll need to have [Loom](https://github.com/OPEnSLab-OSU/Loom/wiki/) installed
 - Basic experience configuring devices using Loom
 - A Loom compatible arduino (e.g. adafruit feather m0)
-- a WiFi or Ethernet shield
-- a way to connect the arduino to the internet (WiFi or ethernet)
+- a WiFi, Ethernet shield, or LTE Shield
+- a way to connect the arduino to the internet (WiFi, Ethernet, or LTE)
 
 ### Adding Spool to the Config
 
