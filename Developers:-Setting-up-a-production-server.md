@@ -111,7 +111,9 @@ If this is the user-facing server, set up to accept traffic from the cloudflare 
 
 Add Cloudflare to the iptables:
 ``` bash
-for ip in `curl -s https://www.cloudflare.com/ips-v4`;\ do sudo iptables -I INPUT -p tcp -m multiport --dports https -s $ip -j ACCEPT;\ done
+for ip in `curl -s https://www.cloudflare.com/ips-v4`;\ 
+do sudo iptables -I INPUT -p tcp -m multiport --dports https -s $ip -j ACCEPT;\ 
+done
 ```
 Save the iptables: `sudo netfilter-persistent save`
 
