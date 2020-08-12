@@ -24,9 +24,17 @@ You've now created a new network! If you go back to the dashboard, you should se
 
 Once you've created a network and saved the credentials to your computer you're ready to configure your loom device. If you haven't created a network see [creating a network](https://github.com/OPEnSLab-OSU/Spool/wiki/Using-Spool#create-a-network).
 
-You'll need to have [Loom](https://github.com/OPEnSLab-OSU/Loom/wiki/) installed, some basic experience configuring devices using Loom, and a Loom compatible device with a WiFi or Ethernet shield.
+### Dependencies
+- You'll need to have [Loom](https://github.com/OPEnSLab-OSU/Loom/wiki/) installed
+- Basic experience configuring devices using Loom
+- A Loom compatible arduino (e.g. adafruit feather m0)
+- a WiFi or Ethernet shield
+- a way to connect the arduino to the internet (WiFi or ethernet)
 
-To enable Spool logging, in your Loom device's `config.h` file add a component for Spool, replacing <Coordinator Id> with your device id, <Your Device Certificate> with your device certificate, and <Your Device Key> with your device key. All of these values are found in the network credentials you downloaded when creating a network.
+### Adding Spool to the Config
+
+To enable Spool logging you must add Spool to your Loom config.
+In your project folder open the `config.h` file and add this json to the components array,
 
 ``` cpp
 {\
@@ -44,8 +52,14 @@ To enable Spool logging, in your Loom device's `config.h` file add a component f
       ]\
     }\
 ```
+replacing <Coordinator Id> with your device id, <Your Device Certificate> with your device certificate, and <Your Device Key> with your device key. These values can be found in the `loom_configuration.json` file you downloaded from Spool after creating a network.
 
-If you don't already have an internet platform in your `config.h`, add one. For example, Ethernet:
+```
+
+```
+
+
+If you don't already have an internet platform module in your `config.h`, add one. For example, add Ethernet by adding this json into the components array:
 
 ``` cpp
  {\
@@ -58,7 +72,7 @@ If you don't already have an internet platform in your `config.h`, add one. For 
     },\
 ```
 
-Your Loom device's config.h file should now look something like this:
+Your Loom device's config.h file should look like this:
 
 ``` cpp
 "{\
@@ -69,26 +83,6 @@ Your Loom device's config.h file should now look something like this:
 		'interval':2000\
 	},\
 	'components':[\
-		{\
-			'name':'Analog',\
-			'params':[\
-				8,\
-				12,\
-				true,\
-				true,\
-				true,\
-				true,\
-				true,\
-				true,\
-				1,\
-				1,\
-				1,\
-				1,\
-				1,\
-				1,\
-				25.0\
-			]\
-		},\
    {\
       'name':'Ethernet',\
       'params':[\
@@ -115,7 +109,7 @@ Your Loom device's config.h file should now look something like this:
 }"
 ```
 
-In your device's .ino file, add a line to publish to Spool every data collection cycle. Call `Loom.Spool().publish();` after `Loom.package();`.
+In your device's `loop()` function, add a line to publish to Spool every data collection cycle. Call `Loom.Spool().publish();` after `Loom.package();`.
 
 Your sketch should look something like
 
