@@ -1,6 +1,6 @@
 Spool currently allows you to add networks and devices, log data from them, and create simple graph visualizations of the data.
 
-To do anything, you need to have an account. If you work at OPEnS and are using the OPEnS Auth0 there is a test user (username: testuser, password: ask Maddie Smith). Otherwise, you'll need to create a user in your Auth0.
+To do anything, you need to have an account. If you work at OPEnS you can request an account from Maddie Smith. Otherwise, you'll need to create a user in your auth0 tenant.
 
 ## Devices and Networks
 
