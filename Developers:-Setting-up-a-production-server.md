@@ -218,7 +218,7 @@ MONGO_USERNAME={Your mongodb username}
 MONGO_ADDRESS={uri address of your mongo db after the @}
 ```
 
-If you haven't set up an Auth0 tenant yet, read [setting up auth0](https://github.com/OPEnSLab-OSU/Spool/wiki/Developers:-Setting-up-Auth0).
+If you haven't set up an Auth0 tenant yet, read [setting up auth0](https://github.com/OPEnSLab-OSU/Spool/wiki/Developers:-Setting-up-Auth0). If you don't have a MongoDB you can set up a free cluster at https://cloud.mongodb.com/.
 
 ## Running Spool
 
