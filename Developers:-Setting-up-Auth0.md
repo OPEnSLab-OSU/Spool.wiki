@@ -16,4 +16,4 @@ Then click "Settings." Add the domain name of your Spool server in "Allowed Call
 
 ## Information to keep track of for Spool
 
-To configure spool you'll need your Auth0 tenant domain, the client id for the application you created, and your Spool server domain.
+To configure spool you'll need your Auth0 tenant domain, the client id for the application you created, your API identifier, and your Spool server domain.
