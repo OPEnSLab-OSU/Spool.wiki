@@ -26,7 +26,7 @@ Spool organizes your IoT system into **devices** and **networks**. A **device** 
 
 You've now created a new network! If you go back to the dashboard, you should see your new network there.
 
-## Add Spool logging to a Loom device
+## 4. Add Spool logging to a Loom device
 
 Once you've created a network and saved the credentials to your computer you're ready to configure your loom device. If you haven't created a network see [creating a network](https://github.com/OPEnSLab-OSU/Spool/wiki/Using-Spool#create-a-network).
 
@@ -37,7 +37,7 @@ Once you've created a network and saved the credentials to your computer you're 
 - a WiFi, Ethernet shield, or LTE Shield
 - a way to connect the arduino to the internet (WiFi, Ethernet, or LTE)
 
-### 4. Add Spool to the Config
+### Add Spool to the Config
 
 To enable Spool logging you must add Spool to your Loom config.
 In your project folder open the `config.h` file and add this json to the components array,
