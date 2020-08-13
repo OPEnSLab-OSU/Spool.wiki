@@ -14,6 +14,6 @@ In your new application write down the client id, you'll need it later.
 
 Then click "Settings." Add the domain name of your Spool server in "Allowed Callback URLs" and "Allowed Logout URLs" (e.g. https://spool.open-sensing.org).
 
-## Information to keep track of for Spool
+## Information to track for Spool
 
 To configure spool you'll need your Auth0 tenant domain, the client id for the application you created, your API identifier, and your Spool server domain.
