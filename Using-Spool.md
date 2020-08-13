@@ -78,7 +78,7 @@ If you don't already have an internet platform module in your `config.h`, add on
     },\
 ```
 
-Your Loom device's config.h file should look like this:
+Your Loom device's config.h file should look like this (if you're using ethernet):
 
 ``` cpp
 "{\
@@ -93,7 +93,7 @@ Your Loom device's config.h file should look like this:
       'name':'Ethernet',\
       'params':[\
         'Ether1',\
-        [152,118,182,16,97,214],\
+        [<your-mac-address-in-decimal>],\
         [192,168,0,1]
       ]\
     },\
@@ -155,9 +155,10 @@ void loop()
 {
 	Loom.measure();
 	Loom.package();
+        Loom.Spool().publish();
 	Loom.display_data();
 	Loom.pause();
-        Loom.Spool().publish();
+        
 }
 ```
 
