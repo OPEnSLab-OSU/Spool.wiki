@@ -164,7 +164,7 @@ void loop()
 Now you're ready to upload the code to your device and check that it works! 
 If you open your serial monitor you should see messages from Spool [Add serial monitor picture]. You can also check your device at spool.open-sensing.org to see if your data is being recorded under the "Configurator" device.
 
-If you are having challenges with integrating your device with Loom, please submit a Github issue on the [Loom repository]() for hardware support.
+If you are having challenges with integrating your device with Loom, please submit a Github issue on the [Loom repository](https://github.com/OPEnSLab-OSU/Loom/issues) for hardware support.
 
 ## 5. Add a device
 
