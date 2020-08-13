@@ -43,10 +43,10 @@ In your project folder open the `config.h` file and add this json to the compone
       'name':'Spool',\
       'params':[\
         'Spool1',\
-        7001,\
-        '<Coordinator_Id>',\
-        '<Device Id>',\
-        '<Data Run>',\
+        <internet_type>,\
+        '<coordinator_id>',\
+        '<device_id>',\
+        '<data_run>',\
         '-----BEGIN CERTIFICATE-----<Your Device Certificate>-----END CERTIFICATE-----\n',\
         '-----BEGIN EC PRIVATE KEY-----<Your Device Key>-----END EC PRIVATE KEY-----\n',\
         'device.open-sensing.org',\
@@ -54,7 +54,7 @@ In your project folder open the `config.h` file and add this json to the compone
       ]\
     }\
 ```
-replacing <Coordinator Id> with your device id, <Your Device Certificate> with your device certificate, and <Your Device Key> with your device key. These values can be found in the `loom_configuration.json` file you downloaded from Spool after creating a network.
+replacing <internet_type> with 7001 if you are using Ethernet, 7002 if you are using Wifi, or 7003 if you are using LTE. You also need to replace <coordinator_id> with the id of the device's coordinator on your network, <device_id> with your device id; <Your Device Certificate> with your device certificate; and <Your Device Key> with your device key. These values can be found in the `loom_configuration.json` file you downloaded from Spool after creating a network.
 
 ```
 
@@ -111,7 +111,7 @@ Your Loom device's config.h file should look like this:
 }"
 ```
 
-In your device's `loop()` function, add a line to publish to Spool every data collection cycle. Call `Loom.Spool().publish();` after `Loom.package();`.
+In your device's `loop()` function, add a line to publish to Spool every data collection cycle. Call `Loom.Spool().publish();` (or `Loom.publish_all();`) after `Loom.package();`.
 
 Your sketch should look something like
 
