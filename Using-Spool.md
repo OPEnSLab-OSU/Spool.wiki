@@ -4,6 +4,10 @@ Spool currently allows you to add networks and devices, log data from them, and 
 
 To do anything, you need to have an account. If you work at OPEnS you can request an account from Maddie Smith. Otherwise, you'll need to create a user in your auth0 tenant.
 
+## Go to Spool
+
+Once you have an account with Auth0, you can go to Spool by clicking [here](http://spool.open-sensing.org). Log in using your Auth0 username and password, and then you can proceed to add a network and device.
+
 ## Devices and Networks
 
 Spool organizes your IoT system into **devices** and **networks**. A **device** is anything that creates data that is eventually stored in Spool. A **network** represents a collection of devices which communicate to Spool through a single authenticated **coordinator** device. For example, a typical sensor network might consist of five sensor devices and a central coordinator device that receives data from all five sensors and relays it to the internet. In Spool, this would be represented as a network with one coordinator device and five other devices. Only the coordinator device would receive security credentials and communicate with Spool directly. The other devices send their data to the coordinator, which sends it to Spool to be stored as data from the device it originated from. This way you can store and visualize data from individual devices without needing to connect all of them to the internet.
