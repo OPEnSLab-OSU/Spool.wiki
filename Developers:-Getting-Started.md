@@ -9,9 +9,11 @@ To setup Spool locally for development there is a quick install script.
 
 Spool requires that npm, OpenSSL and docker desktop are all installed.
 
+Docker System Requirements: To run Docker on Windows, you need HyperV installed. This comes with Windows 10 Education, Pro, and Enterprise. If you are using Windows 10 Home, you need to install it.
+
 [Get npm](https://www.npmjs.com/get-npm)
 
-[Get Docker](https://docs.docker.com/get-docker/)
+[Get Docker](https://docs.docker.com/get-docker/) (Windows 10 Home Users: [Get HyperV](https://docs.docker.com/docker-for-windows/install-windows-home/))
 
 OpenSSL comes preinstalled on Mac OS X and many Linux Distros. If you are using Windows, OpenSSL is included in Git for Windows (see [here](https://stackoverflow.com/questions/50625283/how-to-install-openssl-in-windows-10)) or you can find unofficial binaries on the [OpenSSL wiki](https://wiki.openssl.org/index.php/Binaries).
 To make sure that OpenSSL is installed run 
