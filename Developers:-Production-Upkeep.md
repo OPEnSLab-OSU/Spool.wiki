@@ -1,7 +1,7 @@
 ## Certificates
 ### LetsEncrypt Certificate Management
-* Creation Guide
-* Renewal Guide
+* [Creation Guide](https://github.com/OPEnSLab-OSU/Spool/wiki/Developers:-Managing-Certificates#generating-production-certificates)
+* [Renewal Guide](https://github.com/OPEnSLab-OSU/Spool/wiki/Developers:-Managing-Certificates#autorenewing-production-certificates)
 
 ### Certificate Authority Management
 
