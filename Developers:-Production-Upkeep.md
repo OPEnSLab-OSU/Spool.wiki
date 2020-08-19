@@ -15,4 +15,10 @@ Spool relies on dependencies from Node Package Manager (NPM), an open-source rep
 ## Managing Users
 We will add this section when we launch Spool for users.
 
+### Creating a user
+
+### Changing the password
+
+### Deleting a user
+
 ## Continuous Deployment Setup
