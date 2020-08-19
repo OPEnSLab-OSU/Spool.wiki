@@ -2,7 +2,7 @@ Spool currently allows you to add networks and devices, log data from them, and 
 
 ## 1. Get an Account
 
-To do anything, you need to have an account. If you work at OPEnS you can request an account from Maddie Smith. Otherwise, you'll need to create a user in your Auth0 tenant.
+To do anything, you need to have an account. If you are trying to use https://spool.open-sensing.org you can request an account from Maddie Smith. Otherwise, you'll need to create a user in your Auth0 tenant.
 
 ## 2. Go to Spool
 
