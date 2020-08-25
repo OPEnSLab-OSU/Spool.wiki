@@ -15,11 +15,15 @@ Docker System Requirements: To run Docker on Windows, you need HyperV installed.
 
 [Get Docker](https://docs.docker.com/get-docker/) (Windows 10 Home Users: [Get HyperV](https://docs.docker.com/docker-for-windows/install-windows-home/))
 
-OpenSSL comes preinstalled on Mac OS X and many Linux Distros. If you are using Windows, OpenSSL is included in Git for Windows (see [here](https://stackoverflow.com/questions/50625283/how-to-install-openssl-in-windows-10)) or you can find unofficial binaries on the [OpenSSL wiki](https://wiki.openssl.org/index.php/Binaries).
-To make sure that OpenSSL is installed run 
+If you are on Windows:
+[Get Git for Windows](https://git-scm.com/download/win)
+
+OpenSSL comes preinstalled on Mac OS X and many Linux Distros. On Windows, it is included in Git for Windows.
 ```openssl version```
 
-Now you can install and setup Spool. In the directory you want to install Spool in, run
+Now you can install and setup Spool. On Mac and Linux run all commands in the terminal. On Windows run commands in Git Bash (installed with Git for Windows).
+
+In the directory you want to install Spool in, run
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/OPEnSLab-OSU/Spool/master/setup/Install-Spool.sh | sh
