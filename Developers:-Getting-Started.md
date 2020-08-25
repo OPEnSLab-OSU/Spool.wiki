@@ -19,7 +19,7 @@ If you are on Windows:
 [Get Git for Windows](https://git-scm.com/download/win)
 
 OpenSSL comes preinstalled on Mac OS X and many Linux Distros. On Windows, it is included in Git for Windows.
-```openssl version```
+To confirm that OpenSSL is installed you can run ```openssl version```.
 
 Now you can install and setup Spool. On Mac and Linux run all commands in the terminal. On Windows run commands in Git Bash (installed with Git for Windows).
 
